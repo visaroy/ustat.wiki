@@ -35,7 +35,8 @@ sh ./install.sh --force
 send metrics to:
 
 # [influxdb](https://github.com/influxdata/influxdb)
-#### ☝️ please note:  
+#####  [[outputs.influxdb]]
+☝️ please note:  
 in this case your [`influxdb`](https://github.com/influxdata/influxdb) database is available at `http://localhost:8086`
 ```
 [[outputs.influxdb]]
@@ -44,7 +45,8 @@ in this case your [`influxdb`](https://github.com/influxdata/influxdb) database 
 ```
 
 # [opentsdb](https://github.com/OpenTSDB/opentsdb)
-#### ☝️ please note:  
+#####  [[outputs.opentsdb]]
+☝️ please note:  
 in this case your [`opentsdb`](https://github.com/OpenTSDB/opentsdb) database is available at `http://localhost:4242`
 ```
 [[outputs.opentsdb]]
@@ -53,7 +55,8 @@ in this case your [`opentsdb`](https://github.com/OpenTSDB/opentsdb) database is
 ```
 
 # [prometheus](https://github.com/prometheus/prometheus)
-#### ☝️ please note:  
+#####  [[outputs.prometheus]]  
+☝️ please note:  
 in this case your [`prometheus`](https://github.com/prometheus/prometheus) database is available at `http://localhost:9090`
 ```
 [[outputs.prometheus]]
@@ -62,7 +65,8 @@ in this case your [`prometheus`](https://github.com/prometheus/prometheus) datab
 ```
 
 # [graphite](https://github.com/graphite-project)
-#### ☝️ please note:  
+#####  [[outputs.graphite]]  
+☝️ please note:  
 in this case your [`opentsdb`](https://github.com/graphite-project) database is available at `http://localhost:8080`
 ```
 [[outputs.graphite]]
